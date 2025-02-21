@@ -1,5 +1,7 @@
 # [Event Organizer] Mobile and Web Application
 by Kelompok 2 SOA
+## Note
+**[] = Placeholder**
 ## Short Description
 [Event Organizer] App adalah _your one-stop booking mobile and Web application_ untuk vendor [Event Organizer] yang menyediakan berbagai macam paket dengan masing-masing benefit sesuai dengan kebutuhan event pengguna. 
 ## Application Tabs
@@ -47,5 +49,3 @@ Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunju
 * PostgreSQL / Firebase untuk menyimpan data event dan statusnya.
 ## Referensi
 https://akusarapro.com/
-## Note
-**[] = Placeholder**
