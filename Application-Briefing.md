@@ -47,3 +47,5 @@ Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunju
 * PostgreSQL / Firebase untuk menyimpan data event dan statusnya.
 ## Referensi
 https://akusarapro.com/
+## Note
+**[] = Placeholder**
