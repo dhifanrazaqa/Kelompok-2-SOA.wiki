@@ -34,7 +34,7 @@ Di sini ada 2 segmen yaitu:
 2. Booked Services:
 * Paket-paket yang pernah/sedang Dipesan (drop down detail yang akan diisi di **Page Pembelian** dan status service yang diupdate oleh admin)
 
-### Page Pembelian
+### Page Pendaftaran
 Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunjukkan:
 1. Benefit apa saja yang mereka dapatkan -> Next
 2. Kolom pengisian detail acara yaitu:
