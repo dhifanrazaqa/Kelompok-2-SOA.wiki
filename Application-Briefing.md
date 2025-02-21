@@ -3,6 +3,7 @@ by Kelompok 2 SOA
 
 ## Note
 **[] = Placeholder**
+
 **Screenshot Adalah dan Berasal dari Referensi**
 
 ## Short Description
