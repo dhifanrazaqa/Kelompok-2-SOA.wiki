@@ -1,9 +1,12 @@
 # [Event Organizer] Mobile and Web Application
 by Kelompok 2 SOA
+
 ## Note
 **[] = Placeholder**
+
 ## Short Description
 [Event Organizer] App adalah _your one-stop booking mobile and Web application_ untuk vendor [Event Organizer] yang menyediakan berbagai macam paket dengan masing-masing benefit sesuai dengan kebutuhan event pengguna. 
+
 ## Application Tabs
 ### Home
 Homepage adalah halaman utama yang akan paling sering digunakan dan dibutuhkan oleh calon pengguna jasa [Event Organizer]. Di sini, pengguna akan langsung menemukan:
@@ -17,8 +20,11 @@ Homepage adalah halaman utama yang akan paling sering digunakan dan dibutuhkan o
 ![image](https://github.com/user-attachments/assets/cc399692-65ac-499d-9f46-f2811dbad89b)
 5. FAQ, 
 ![image](https://github.com/user-attachments/assets/a0eeaeef-354f-4af0-afd5-d77ff4a34e4e)
+
 ### [About]
+
 ### [Events]
+
 ### Account
 Di dalam account, pengguna akan diberikan opsi untuk sign up/login dimana akan diminta login menggunakan email dan password. 
 Di sini ada 2 segmen yaitu:
@@ -40,12 +46,15 @@ Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunju
 * Email
 * Budget (diberikan opsi range harga, misalnya [5-10 Juta], [10-20 Juta], dll) -> Next
 3. Kolom Centang **Terms and Conditions** (linknya ada di teks) -> Submit
+
 ## Software & APIs
+Ini adalah software dan API yang digunakan untuk web & mobile application ini
 1. Frontend:
 * React.js (Web) untuk tampilan modern dan responsif.
 * React Native / Flutter (Mobile) jika ingin aplikasi mobile.
 2. Backend & Database
 * Node.js + Express.js atau Django untuk backend.
 * PostgreSQL / Firebase untuk menyimpan data event dan statusnya.
+
 ## Referensi
 https://akusarapro.com/
