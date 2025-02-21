@@ -2,9 +2,8 @@
 by Kelompok 2 SOA
 
 ## Note
-**[] = Placeholder**
-
-**Screenshot Adalah dan Berasal dari Referensi**
+* **[] = Placeholder**
+* **Screenshot Adalah dan Berasal dari Referensi**
 
 ## Short Description
 [Event Organizer] App adalah _your one-stop booking mobile and Web application_ untuk vendor [Event Organizer] yang menyediakan berbagai macam paket dengan masing-masing benefit sesuai dengan kebutuhan event pengguna. 
