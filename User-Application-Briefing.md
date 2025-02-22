@@ -41,7 +41,8 @@ Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunju
 1. Benefit apa saja yang mereka dapatkan -> Next
 2. Kolom pengisian detail acara yaitu:
 * Nama Event
-* Lokasi Event
+* Tipe Event (opsi [konser], [party], dll)
+* Lokasi Event (domisili)
 * Nama Organisasi
 * Nama Narahubung
 * Nomor Telepon
