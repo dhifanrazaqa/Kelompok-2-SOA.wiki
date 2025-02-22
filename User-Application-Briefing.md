@@ -34,6 +34,7 @@ Di sini ada 2 segmen yaitu:
 * Email
 2. Booked Services:
 * Paket-paket yang pernah/sedang Dipesan (drop down detail yang akan diisi di **Page Pembelian** dan status service yang diupdate oleh admin)
+3. Logout
 
 ### Page Pendaftaran
 Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunjukkan:
