@@ -1,7 +1,31 @@
 # Mockup
 _Mockup homepage_ memiliki peran yang sangat penting dalam pengembangan perangkat lunak karena berfungsi sebagai visualisasi awal konsep sebelum proses pengkodean dimulai. Selain itu, _mockup_ membantu mempermudah komunikasi antara desainer dan developer. Berikut ini adalah _mockup_ untuk _homepage_ dari aplikasi ini, mungkin saja terjadi perubahan kedepannya dikarenakan pernambahan fitur atau penyesuaian.
 
-##
+## Dashboard
+<img width="960" alt="{4279F4D7-5246-4F2A-941D-B535797D7B9F}" src="https://github.com/user-attachments/assets/6a2643ee-5989-44d1-9c11-e3ed51e5e36f" />
+
+Dashboard berfungsi sebagai pusat informasi bagi pengguna untuk memantau status layanan yang telah mereka pesan. Dalam dashboard ini, pengguna dapat melihat status pemesanan seperti Consultation, In Progress, dll. Selain itu, detail acara seperti nama event, tanggal, dan lokasi juga ditampilkan.
+
+## Paket-Paket yang Tersedia
+<img width="960" alt="{1568E499-8E5B-488B-A47E-0C0FE5A34ECD}" src="https://github.com/user-attachments/assets/6f721cd2-5883-4b39-b4d5-ac159bef197c" />
+
+Bagian ini menampilkan berbagai paket event yang ditawarkan oleh event organizer. Setiap paket disajikan dengan gambar menarik dan deskripsi singkat mengenai fasilitas yang disertakan.
+
+## Portofolio
+<img width="960" alt="{725D53B5-C5F8-47D8-B142-EBB36B74D488}" src="https://github.com/user-attachments/assets/719fc919-4bd1-4c7d-a787-44ddfa174dc5" />
+<img width="437" alt="{36D8E5BA-CB67-4224-BA2A-CCAB4BD62284}" src="https://github.com/user-attachments/assets/6cd411a2-0032-4bf6-a909-b70df333c811" />
+
+Portofolio berperan penting dalam membangun kredibilitas penyedia jasa event organizer. Bagian ini menampilkan klien-klien yang sudah menggunakan jasa event organizer ini dan proyek-proyek yang telah dijalankan belakangan ini melalui galeri foto dan video dari event yang telah sukses dikerjakan. Selain itu, deskripsi proyek ditampilkan untuk menambah kepercayaan pengguna baru.
+
+## Langkah-langkah kerja sama dengan pengguna
+![image](https://github.com/user-attachments/assets/e14e526a-25e4-444a-944b-170454677ab0)
+
+Agar pengguna lebih memahami bagaimana mereka bisa bekerja sama dengan event organizer, diperlukan penjelasan singkat mengenai tahapan prosesnya. Setiap tahap dapat dijelaskan secara singkat dengan bantuan ilustrasi untuk memperjelas proses dan membuat informasi lebih mudah dicerna.
+
+## FAQ
+<img width="436" alt="{1ACEE17D-FE96-4827-9B76-7CA678D1E60E}" src="https://github.com/user-attachments/assets/38ea452e-b549-46dc-b7ec-6e78c0b4e4c9" />
+
+FAQ  menyajikan jawaban atas pertanyaan-pertanyaan umum yang sering diajukan oleh calon pelanggan. Dengan menggunakan format accordion-style, setiap pertanyaan dapat diklik untuk membuka jawaban yang lengkap tanpa mengganggu tampilan keseluruhan. Dbagian FAQ ini mempermudah pengguna untuk menemukan informasi tentang cara pemesanan sehingga dapat mengurangi kebingungan dan meningkatkan kepuasan pelanggan.
 
 # Database
 Dalam pengembangan sebuah aplikasi perangkat lunak penting untuk menyiapkan _design_ dari _database_ yang akan digunakan. _Design database_ ini akan digunakan sebagai acuan pada saat proses pengembangan berlangsung, dengan _design_ yang lengkap dan jelas proses pengembangan akan menjadi lebih mudah. Setelah menentukan fitur-fitur apa saja yang akan ada di aplikasi, berikut ini adalah gambaran umum dari database pada aplikasi ini, kedepannya mungkin saja ada perubahan karena penambahan fitur atau penyesuaian.
