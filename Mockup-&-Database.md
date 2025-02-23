@@ -1,5 +1,7 @@
 # Mockup
-![]("C:\Users\Vino\Downloads\{0A562C62-1B5C-47AD-A850-3DDBAE7B15B0}.png")
+_Mockup homepage_ memiliki peran yang sangat penting dalam pengembangan perangkat lunak karena berfungsi sebagai visualisasi awal konsep sebelum proses pengkodean dimulai. Selain itu, _mockup_ membantu mempermudah komunikasi antara desainer dan developer. Berikut ini adalah _mockup_ untuk _homepage_ dari aplikasi ini, mungkin saja terjadi perubahan kedepannya dikarenakan pernambahan fitur atau penyesuaian.
+
+##
 
 # Database
 Dalam pengembangan sebuah aplikasi perangkat lunak penting untuk menyiapkan _design_ dari _database_ yang akan digunakan. _Design database_ ini akan digunakan sebagai acuan pada saat proses pengembangan berlangsung, dengan _design_ yang lengkap dan jelas proses pengembangan akan menjadi lebih mudah. Setelah menentukan fitur-fitur apa saja yang akan ada di aplikasi, berikut ini adalah gambaran umum dari database pada aplikasi ini, kedepannya mungkin saja ada perubahan karena penambahan fitur atau penyesuaian.
