@@ -1,8 +1,23 @@
 # Database
-Dalam pengembangan sebuah aplikasi perangkat lunak penting untuk menyiapkan _design_ dari _database_ yang akan digunakan. _Design database_ ini akan digunakan sebagai acuan pada saat proses pengembangan berlangsung, dengan _design_ yang lengkap dan jelas proses pengembangan akan menjadi lebih mudah.
+Dalam pengembangan sebuah aplikasi perangkat lunak penting untuk menyiapkan _design_ dari _database_ yang akan digunakan. _Design database_ ini akan digunakan sebagai acuan pada saat proses pengembangan berlangsung, dengan _design_ yang lengkap dan jelas proses pengembangan akan menjadi lebih mudah. Setelah menentukan fitur-fitur apa saja yang akan ada di aplikasi, berikut ini adalah gambaran umum dari database pada aplikasi ini, kedepannya mungkin saja ada perubahan karena penambahan fitur atau penyesuaian.
 
 ## ERD (Entity Relationship Diagram)
 ![EO App ERD drawio (2)](https://github.com/user-attachments/assets/f3a25027-1104-4d7a-a810-f26957f39039)
+Pada ERD yang sudah dirancang, terdapat enam entitas dan lima relasi yang ada di _database_. Entitas yang digambarkan dengan simbol rectangle atau persegi panjang merupakan suatu objek yang dapat dibedakan atau dapat diidentifikasikan secara unik dengan objek lainnya. Salah satunya adalah "User" yang menggambarkan objek pengguna di database. Masing-masing entitas memiliki atributnya tersendiri yang digambarkan dengan simbol oval, atribut merupakan karakteristik dari masing-masing entitas. Setiap entitas juga memiliki key atribut yang digambarkan dengan simbol oval berwarna merah dengan tulisan yang digaris bawah. Key atribut digunakan untuk membedakan setiap baris data secara unik.
+
+Masing-masing entitas dihubungkan dengan sebuah relasi untuk menentukan hubungannya dengan entitas tertentu. Setiap relasi memiliki kardinalitas yang berbeda sesuai dengan kasus masing-masing. Kardinalitas menunjukkan jumlah maksimum entitas yang dapat berelasi dengan entitas pada entitas yang lain. Sebagai contoh pada relasi books antara entitas User dan entitas Booking, satu User dapat melakukan pemesanan (books) pada banyak Booking. Notasi yang berada di garis (1 atau N) menunjukkan jumlah kardinalitas dari masing-masing entitas.
 
 ## Logical Database Diagram
 ![EO Diagram (1)](https://github.com/user-attachments/assets/55047098-549d-4120-a4f6-73c3d9532831)
+Dari design ERD yang sudah dibuat, dilakukan juga pengimplementasian design ke dalam bentuk tabel beserta dengan tipe data untuk masing-masing atribut dengan notasi crow's foot yang menunjukkan kardinalitas. Hal yang mungkin perlu diberi garis bawah adalah penggunaan UUID untuk atribut key. Jadi kenapa menggunakan UUID? UUID (Universally Unique Identifier) digunakan karena kemampuannya untuk memberikan ID yang unik secara universal tanpa memerlukan koordinasi antar server, sangat berguna dalam distributed system. UUID juga lebih aman karena sulit ditebak, mendukung skalabilitas dengan menghindari bentrokan ID data dari berbagai sumber, dan tidak bergantung pada jenis atau arsitektur database tertentu.
+
+Kedua design database diatas sudah dilakukan normalisasi sebelumnya, dapat diperhatikan pada tabel price_ranges dan event_types dilakukan pembuatan tabel atau entitas tersendiri. Hal ini dilakukan dengan maksud skalabilitas, karena keduanya merupakan data kategorikal dan mungkin saja di masa yang akan datang kategori nya akan bertambah, maka lebih baik dibuat tabel terpisah dibandingkan dibuat sebagai enum. Berbeda kasusnya dengan atribut status, lebih baik atribut ini dibuat dengan tipe data enum karena kemungkinan bertambahnya kategori status di masa depan sedikit sekali.
+
+## Tools
+* draw.io
+* dbdiagram.io
+
+## Referensi
+* [Codepolitan](https://www.codepolitan.com/blog/mau-paham-database-kenalan-dulu-sama-erd-biar-gak-bingung-terus-dwfilz/)
+* [Why UUID](https://blog.boot.dev/clean-code/what-are-uuids-and-should-you-use-them/)
+* [Database Normalization](https://www.freecodecamp.org/news/database-normalization-1nf-2nf-3nf-table-examples/)
