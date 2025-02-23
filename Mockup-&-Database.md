@@ -1,3 +1,6 @@
+# Mockup
+![]("C:\Users\Vino\Downloads\{0A562C62-1B5C-47AD-A850-3DDBAE7B15B0}.png")
+
 # Database
 Dalam pengembangan sebuah aplikasi perangkat lunak penting untuk menyiapkan _design_ dari _database_ yang akan digunakan. _Design database_ ini akan digunakan sebagai acuan pada saat proses pengembangan berlangsung, dengan _design_ yang lengkap dan jelas proses pengembangan akan menjadi lebih mudah. Setelah menentukan fitur-fitur apa saja yang akan ada di aplikasi, berikut ini adalah gambaran umum dari database pada aplikasi ini, kedepannya mungkin saja ada perubahan karena penambahan fitur atau penyesuaian.
 
