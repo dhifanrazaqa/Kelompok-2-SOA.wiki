@@ -27,6 +27,9 @@ Agar pengguna lebih memahami bagaimana mereka bisa bekerja sama dengan event org
 
 FAQ  menyajikan jawaban atas pertanyaan-pertanyaan umum yang sering diajukan oleh calon pelanggan. Dengan menggunakan format accordion-style, setiap pertanyaan dapat diklik untuk membuka jawaban yang lengkap tanpa mengganggu tampilan keseluruhan. Dbagian FAQ ini mempermudah pengguna untuk menemukan informasi tentang cara pemesanan sehingga dapat mengurangi kebingungan dan meningkatkan kepuasan pelanggan.
 
+## Tools
+* Figma
+
 # Database
 Dalam pengembangan sebuah aplikasi perangkat lunak penting untuk menyiapkan _design_ dari _database_ yang akan digunakan. _Design database_ ini akan digunakan sebagai acuan pada saat proses pengembangan berlangsung, dengan _design_ yang lengkap dan jelas proses pengembangan akan menjadi lebih mudah. Setelah menentukan fitur-fitur apa saja yang akan ada di aplikasi, berikut ini adalah gambaran umum dari database pada aplikasi ini, kedepannya mungkin saja ada perubahan karena penambahan fitur atau penyesuaian.
 
