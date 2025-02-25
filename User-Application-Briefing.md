@@ -1,4 +1,4 @@
-# [Event Organizer] Mobile and Web Application
+# [Event Organizer] Web Application
 by Kelompok 2 SOA
 
 ## Note
@@ -6,7 +6,7 @@ by Kelompok 2 SOA
 * **Screenshot Adalah & Berasal dari Referensi**
 
 ## Short Description
-[Event Organizer] App adalah _your one-stop booking mobile and Web application_ untuk vendor [Event Organizer] yang menyediakan berbagai macam paket dengan masing-masing benefit sesuai dengan kebutuhan event pengguna. 
+[Event Organizer] App adalah _your one-stop booking web application_ untuk vendor [Event Organizer] yang menyediakan berbagai macam paket dengan masing-masing benefit sesuai dengan kebutuhan event pengguna. 
 
 ## Application Tabs
 ### Home
@@ -43,6 +43,7 @@ Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunju
 * Nama Event
 * Tipe Event (opsi [konser], [party], dll)
 * Lokasi Event (domisili)
+* Target Event (private atau public)# 
 * Nama Organisasi
 * Nama Narahubung
 * Nomor Telepon
@@ -54,7 +55,6 @@ Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunju
 Ini adalah software dan API yang digunakan untuk web & mobile application ini
 1. Frontend:
 * React.js (Web) untuk tampilan modern dan responsif.
-* React Native / Flutter (Mobile) jika ingin aplikasi mobile.
 2. Backend & Database
 * Node.js + Express.js atau Django untuk backend.
 * PostgreSQL / Firebase untuk menyimpan data event dan statusnya.
