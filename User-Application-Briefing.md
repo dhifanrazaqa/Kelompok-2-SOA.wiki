@@ -26,6 +26,8 @@ Homepage adalah halaman utama yang akan paling sering digunakan dan dibutuhkan o
 
 ### [Events]
 
+### Contact
+
 ### Account
 Di dalam account, pengguna akan diberikan opsi untuk sign up/login dimana akan diminta login menggunakan email dan password. 
 Di sini ada 2 segmen yaitu:
