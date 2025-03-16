@@ -1,11 +1,11 @@
-# Memorika Stories Web Application
+# Memorika Organizing Web Application
 by Kelompok 2 SOA
 
 ## Note
 * **Screenshot Adalah & Berasal dari Referensi**
 
 ## Short Description
-Memorika Stories App adalah _your one-stop booking web application_ untuk vendor [Event Organizer] yang menyediakan berbagai macam paket dengan masing-masing benefit sesuai dengan kebutuhan event pengguna. 
+Memorika Organizing App adalah _your one-stop booking web application_ untuk vendor [Event Organizer] yang menyediakan berbagai macam paket dengan masing-masing benefit sesuai dengan kebutuhan event pengguna. 
 
 ## Application Tabs
 ### Home
