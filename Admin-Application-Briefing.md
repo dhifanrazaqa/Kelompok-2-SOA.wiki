@@ -39,10 +39,10 @@ Di page submission, admin dapat menambahkan dan mengubah poin-poin event yaitu:
 
 
 Selanjutnya adalah hal-hal yang dapat dicheckmark ✅ untuk diinput dan dilihat oleh user
-1. Checklist (menunjukkan checklist dari sebuah sheets dengan progress bar 1-100%)
-2. Berkas (mengambil data dari google drive berisi file-file berkas seperti RAB, proposal, dll)
-3. Pendaftar (memperlihatkan hasil pendaftar dari database website pendaftaran)
-4. Keuangan (memperlihatkan pie chart yang poin-poinnya adalah proyeksi, target, sponsor, pendaftar dari sebuah sheets)
+1. Checklist (menginputkan sheets untuk menunjukkan checklist dan progress)
+2. Berkas (menginputkan google drive untuk menunjukkan berkas-berkas yang telah dibuat)
+3. Pendaftar (menginputkan database website pendaftaran untuk menunjukkan data-data yang sudah mendaftar)
+4. Keuangan (menginputkan sheets untuk menunjukkan pie chart yang poin-poinnya adalah proyeksi, target, sponsor, dan pendaftar)
 
 
 Di bawah ada tombol cancel, draft (jika admin belum ingin menyimpan perubahan), dan submit
