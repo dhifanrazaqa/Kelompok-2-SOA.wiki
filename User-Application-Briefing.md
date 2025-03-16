@@ -46,12 +46,12 @@ Saat calon pelanggan membuka salah satu paket yang tersedia, mereka akan ditunju
 * Nama Event
 * Tipe Event (opsi [konser], [party], dll)
 * Lokasi Event (domisili)
-* Target Event (private atau public)# 
+* Target Event (private atau public)
 * Nama Organisasi
 * Nama Narahubung
 * Nomor Telepon
 * Email
-* Budget (diberikan opsi range harga, misalnya [5-10 Juta], [10-20 Juta], dll) -> Next
+* Budget (diberikan opsi range harga, misalnya [5-10 Juta], [10-20 Juta], [20-35 Juta], [Tentative]) -> Next
 3. Kolom Centang **Terms and Conditions** (linknya ada di teks) -> Submit
 
 ## Software & APIs
