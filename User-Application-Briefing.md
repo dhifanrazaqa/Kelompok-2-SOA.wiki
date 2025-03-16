@@ -10,7 +10,19 @@ Memorika Organizing App adalah _your one-stop booking web application_ untuk ven
 ## Application Tabs
 ### Home
 Homepage adalah halaman utama yang akan paling sering digunakan dan dibutuhkan oleh calon pengguna jasa [Event Organizer]. Di sini, pengguna akan langsung menemukan:
-1. Dashboard (menunjukkan status Booked Service)
+1. Dashboard (menunjukkan status Booked Service secara sekilas dan saat tombol untuk klik detail)
+
+Di dalam detail, user akan melihat:
+1. PIC Acara (user diberikan data dari penanggung jawab acara yaitu nomor telepon, email, dan foto)
+2. Detail Acara (semua data-data yang telah diinput/direvisi lewat admin)
+3. Status Event (status progress yang diubah lewat admin)
+4. Checklist ✅ (menunjukkan checklist dari sebuah sheets dengan progress bar 1-100%)
+5. Berkas ✅ (mengambil data dari google drive berisi file-file berkas seperti RAB, proposal, dll)
+6. Pendaftar ✅ (memperlihatkan hasil pendaftar dari database website pendaftaran)
+7. Keuangan ✅ (memperlihatkan pie chart yang poin-poinnya adalah proyeksi, target, sponsor, pendaftar dari sebuah sheets)
+
+Note: (✅ artinya hanya muncul jika admin memperbolehkan user untuk melihatnya)
+
 2. Paket-paket event organizing yang tersedia, 
 ![image](https://github.com/user-attachments/assets/186aabf1-6032-476c-bdfc-0d20fac69201)
 3. Portofolio,
@@ -49,7 +61,7 @@ Di sini ada 2 segmen yaitu:
 * Email
 * Change Password
 2. Booked Services:
-* Paket-paket yang pernah/sedang Dipesan (drop down detail yang akan diisi di **Page Pembelian** dan status service yang diupdate oleh admin)
+* Paket-paket yang pernah/sedang Dipesan (drop down detail yang akan diisi di **Page Pembelian**)
 3. Logout
 
 ### Page Pendaftaran
