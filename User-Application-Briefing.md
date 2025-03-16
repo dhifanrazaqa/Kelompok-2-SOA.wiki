@@ -19,7 +19,7 @@ Di dalam detail, user akan melihat:
 4. Checklist ✅ (menunjukkan checklist dari sebuah sheets dengan progress bar 1-100%)
 5. Berkas ✅ (mengambil data dari google drive berisi file-file berkas seperti RAB, proposal, dll)
 6. Pendaftar ✅ (memperlihatkan hasil pendaftar dari database website pendaftaran)
-7. Keuangan ✅ (memperlihatkan pie chart yang poin-poinnya adalah proyeksi, target, sponsor, pendaftar dari sebuah sheets)
+7. Keuangan ✅ (memperlihatkan pie chart yang poin-poinnya adalah proyeksi, target, sponsor, dan pendaftar dari sebuah sheets)
 
 Note: (✅ artinya hanya muncul jika admin memperbolehkan user untuk melihatnya)
 
