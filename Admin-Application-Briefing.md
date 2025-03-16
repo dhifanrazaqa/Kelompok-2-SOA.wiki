@@ -1,8 +1,8 @@
-# Memorika Stories Admin Web Application
+# Memorika Organizing Admin Web Application
 by kelompok 2
 
 ## Short Description
-[Event Organizer] Admin Web App adalah aplikasi dengan UI _barebones_ yang dapat digunakan eksklusif oleh admin, untuk memantau dan mengubah status booking event pelanggan.
+Memorika Organizing Admin Web App adalah aplikasi dengan UI _barebones_ yang dapat digunakan eksklusif oleh admin, untuk memantau dan mengubah status booking event pelanggan.
 
 ## Application Tabs
 
