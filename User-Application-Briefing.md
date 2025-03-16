@@ -24,7 +24,7 @@ Homepage adalah halaman utama yang akan paling sering digunakan dan dibutuhkan o
 
 ### [About]
 
-### [Events]
+### Artikel
 
 ### Contact
 
