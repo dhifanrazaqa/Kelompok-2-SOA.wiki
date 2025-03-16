@@ -1,4 +1,4 @@
-# [Event Organizer] Admin Web Application
+# Memorika Stories Admin Web Application
 by kelompok 2
 
 ## Short Description
