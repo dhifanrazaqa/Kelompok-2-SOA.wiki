@@ -38,7 +38,7 @@ Di page submission, admin dapat menambahkan dan mengubah poin-poin event yaitu:
 3. Status Event (admin dapat menginput tahap yang sedang dilakukan)
 
 
-Selanjutnya adalah hal-hal yang dapat dicheckmark untuk diinput dan dilihat oleh user
+Selanjutnya adalah hal-hal yang dapat dicheckmark ✅ untuk diinput dan dilihat oleh user
 1. Checklist (menunjukkan checklist dari sebuah sheets dengan progress bar 1-100%)
 2. Berkas (mengambil data dari google drive berisi file-file berkas seperti RAB, proposal, dll)
 3. Pendaftar (memperlihatkan hasil pendaftar dari database website pendaftaran)
