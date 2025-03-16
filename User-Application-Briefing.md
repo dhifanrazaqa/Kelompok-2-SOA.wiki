@@ -16,10 +16,10 @@ Di dalam detail, user akan melihat:
 1. PIC Acara (user diberikan data dari penanggung jawab acara yaitu nomor telepon, email, dan foto)
 2. Detail Acara (semua data-data yang telah diinput/direvisi lewat admin)
 3. Status Event (status progress yang diubah lewat admin)
-4. Checklist ✅ (menunjukkan checklist dari sebuah sheets dengan progress bar 1-100%)
-5. Berkas ✅ (mengambil data dari google drive berisi file-file berkas seperti RAB, proposal, dll)
-6. Pendaftar ✅ (memperlihatkan hasil pendaftar dari database website pendaftaran)
-7. Keuangan ✅ (memperlihatkan pie chart yang poin-poinnya adalah proyeksi, target, sponsor, dan pendaftar dari sebuah sheets)
+4. Checklist ✅ (menunjukkan list checklist dengan progress bar 1-100%)
+5. Berkas ✅ (file-file berkas yang sudah selesai seperti RAB, proposal, dll)
+6. List Pembeli Tiket ✅ (memperlihatkan data orang-orang yang telah membeli tiket dan totalnya dari database pembelian tiket)
+7. Keuangan ✅ (memperlihatkan pie chart yang poin-poinnya adalah proyeksi, target, sponsor, dan pembelian tiket)
 
 Note: (✅ artinya hanya muncul jika admin memperbolehkan user untuk melihatnya)
 
