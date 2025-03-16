@@ -22,11 +22,25 @@ Homepage adalah halaman utama yang akan paling sering digunakan dan dibutuhkan o
 5. FAQ, 
 ![image](https://github.com/user-attachments/assets/a0eeaeef-354f-4af0-afd5-d77ff4a34e4e)
 
-### [About]
+### About
+Menjelaskan sejarah EO
+![image](https://github.com/user-attachments/assets/d9adb2d6-af33-43b5-a854-857abc977248)
+
+### Events
+Events berisi semua acara yang telah dibuat
+![image](https://github.com/user-attachments/assets/cfec43dd-2bab-4f20-846b-ec9488d6aa9b)
+
+### Equipments
+Menunjukkan alat-alat yang dimiliki
+![image](https://github.com/user-attachments/assets/43b342b0-a02e-4b78-9133-fde0d3f24f1a)
 
 ### Article
+Page ini dibuat untuk peningkatan SEO website agar dapat ditemukan oleh pencari EO
+![image](https://github.com/user-attachments/assets/7ccf001b-aa18-411d-8042-733e946cf7da)
 
 ### Contact
+Page ini mencantumkan email, whatsapp, office, dan sosmed
+![image](https://github.com/user-attachments/assets/651f3994-5a93-4330-b87b-aa8ded919f06)
 
 ### Account
 Di dalam account, pengguna akan diberikan opsi untuk sign up/login dimana akan diminta login menggunakan email dan password. 
@@ -63,4 +77,5 @@ Ini adalah software dan API yang digunakan untuk web & mobile application ini
 * PostgreSQL / Firebase untuk menyimpan data event dan statusnya.
 
 ## Referensi
-https://akusarapro.com/
+1. https://akusarapro.com/
+2. https://bawormedianetwork.com/
