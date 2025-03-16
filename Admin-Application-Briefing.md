@@ -41,7 +41,7 @@ Di page submission, admin dapat menambahkan dan mengubah poin-poin event yaitu:
 Selanjutnya adalah hal-hal yang dapat dicheckmark ✅ untuk diinput dan dilihat oleh user
 1. Checklist (list checklist event untuk menandakan progress dari 1-100%)
 2. Berkas (berkas-berkas yang telah dibuat)
-3. List Pembeli Tiket Event (mengambil dari database website pembelian tiket untuk menunjukkan orang-orang yang sudah beli tiket)
+3. List Pembeli Tiket Event (mengambil dari database website pembelian tiket untuk menunjukkan data orang-orang yang sudah beli tiket dan totalnya)
 4. Keuangan (pie chart yang poin-poinnya adalah proyeksi, target, sponsor, dan pembelian tiket)
 
 
