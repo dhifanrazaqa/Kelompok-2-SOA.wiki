@@ -15,7 +15,7 @@ Homepage adalah halaman utama yang akan paling sering digunakan dan dibutuhkan o
 Di dalam detail, user akan melihat:
 1. PIC Acara (user diberikan data dari penanggung jawab acara yaitu nomor telepon, email, dan foto)
 2. Detail Acara (semua data-data yang telah diinput/direvisi lewat admin)
-3. Status Event (status progress yang diubah lewat admin [Concepting, Production, Ticketing, Ongoing)
+3. Status Event (status progress yang diubah lewat admin [Concepting, Production, Ticketing, Ongoing]
 4. Checklist ✅ (menunjukkan list checklist dengan progress bar 1-100%)
 5. Berkas ✅ (file-file berkas yang sudah selesai seperti RAB, proposal, dll)
 6. List Pembeli Tiket ✅ (memperlihatkan data orang-orang yang telah membeli tiket dan totalnya dari database pembelian tiket)
@@ -44,7 +44,7 @@ Saat user ingin mendaftar, Ia akan mengisikan:
 * Email
 * Nomor telepon
 
-Kemudian, user akan mendapatkan email link pembayaran yg terintegrasi dengan layanan payment. Saat sudah selesai pembayarannya, tiket akan muncul di **Booked Events**.
+Kemudian, user akan mendapatkan email link pembayaran yg terintegrasi dengan layanan payment. Saat sudah selesai pembayarannya, tiket akan muncul di account **Booked Events**.
 ![image](https://github.com/user-attachments/assets/cfec43dd-2bab-4f20-846b-ec9488d6aa9b)
 
 ### Equipments
