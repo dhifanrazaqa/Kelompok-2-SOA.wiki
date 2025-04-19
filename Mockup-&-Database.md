@@ -45,6 +45,10 @@ Dari design ERD yang sudah dibuat, dilakukan juga pengimplementasian design ke d
 
 Kedua design database diatas sudah dilakukan normalisasi sebelumnya, dapat diperhatikan pada tabel price_ranges dan event_types dilakukan pembuatan tabel atau entitas tersendiri. Hal ini dilakukan dengan maksud skalabilitas, karena keduanya merupakan data kategorikal dan mungkin saja di masa yang akan datang kategori nya akan bertambah, maka lebih baik dibuat tabel terpisah dibandingkan dibuat sebagai enum. Berbeda kasusnya dengan atribut status, lebih baik atribut ini dibuat dengan tipe data enum karena kemungkinan bertambahnya kategori status di masa depan sedikit sekali.
 
+## Pembaruan Database
+Untuk memenuhi requirement yang disediakan dalam pengerjaan Ujian Tengah Semester, terdapat beberapa penambahan di database untuk menyesuaikan aplikasi dengan requirement yang diberikan. Berikut adalah perubahan terbaru dari database yang diimplementasikan:
+![EO Diagram (2)](https://github.com/user-attachments/assets/3c163815-8a2b-4f6a-ad60-30090b774859)
+
 ## Tools
 * draw.io
 * dbdiagram.io
